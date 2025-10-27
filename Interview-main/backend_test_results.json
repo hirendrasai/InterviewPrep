@@ -1,0 +1,112 @@
+{
+  "summary": {
+    "total_tests": 17,
+    "passed_tests": 14,
+    "success_rate": "82.4%",
+    "timestamp": "2025-10-26T07:18:23.676375"
+  },
+  "detailed_results": [
+    {
+      "test": "Root API Endpoint",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:17.528297"
+    },
+    {
+      "test": "User Signup",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:17.788925"
+    },
+    {
+      "test": "Signup Duplicate Email",
+      "success": true,
+      "details": "Status: 400, Expected: 400",
+      "timestamp": "2025-10-26T07:18:17.827324"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:18.128145"
+    },
+    {
+      "test": "Login Invalid Credentials",
+      "success": true,
+      "details": "Status: 401, Expected: 401",
+      "timestamp": "2025-10-26T07:18:18.168817"
+    },
+    {
+      "test": "Unauthorized Access",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Error: Not authenticated",
+      "timestamp": "2025-10-26T07:18:18.209583"
+    },
+    {
+      "test": "Upload Resume",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:18.252468"
+    },
+    {
+      "test": "Upload Job Description",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:18.294256"
+    },
+    {
+      "test": "Upload Invalid File Type",
+      "success": true,
+      "details": "Status: 400, Expected: 400",
+      "timestamp": "2025-10-26T07:18:18.375614"
+    },
+    {
+      "test": "List Documents",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:18.416204"
+    },
+    {
+      "test": "Start Chat Missing Documents",
+      "success": false,
+      "details": "Status: 200, Expected: 400, Error: No error detail",
+      "timestamp": "2025-10-26T07:18:21.317176"
+    },
+    {
+      "test": "Upload Resume",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:21.365285"
+    },
+    {
+      "test": "Upload Job Description",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:21.410053"
+    },
+    {
+      "test": "Start Chat Session",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:23.498363"
+    },
+    {
+      "test": "Chat Query",
+      "success": false,
+      "details": "Status: 500, Expected: 200, Response: Internal Server Error",
+      "timestamp": "2025-10-26T07:18:23.577871"
+    },
+    {
+      "test": "List Documents",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:23.616315"
+    },
+    {
+      "test": "Delete Document",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-26T07:18:23.675443"
+    }
+  ]
+}
